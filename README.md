@@ -7,7 +7,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Operational-KPI-Metric-Tracking?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Operational-KPI-Metric-Tracking/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Operational-KPI-Metric-Tracking?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Operational-KPI-Metric-Tracking/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Operational-KPI-Metric-Tracking?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Operational-KPI-Metric-Tracking/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
@@ -52,7 +52,7 @@ The **Semantic Layer & Headless BI** market is estimated at **$2.5–4B ARR** (2
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Category | License | Description |
+| Project | ⭐ GitHub_Stars | Category | License | Description |
 |---------|---------|----------|---------|-------------|
 | **[Apache Superset](https://github.com/apache/superset)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/superset?style=social)](https://github.com/apache/superset/stargazers) | BI & Dashboarding | Apache-2.0 | Enterprise-grade open-source data exploration and BI visualization platform that pairs with semantic layers like Cube and MetricFlow. |
 | **[Metabase](https://github.com/metabase/metabase)** | [![GitHub Repo stars](https://img.shields.io/github/stars/metabase/metabase?style=social)](https://github.com/metabase/metabase/stargazers) | BI & Dashboarding | AGPL-3.0 | Easy open-source BI and dashboarding tool connecting upstream to centralized metrics stores. Ranked #1 in realtime dashboards (7.8/10, free plan). |
@@ -66,7 +66,7 @@ The **Semantic Layer & Headless BI** market is estimated at **$2.5–4B ARR** (2
 | **[Blueprint Modular](https://pypi.org/project/blueprint-modular/)** | [![GitHub Repo stars](https://img.shields.io/github/stars/blueprint-modular/blueprint?style=social)](https://github.com/blueprint-modular/blueprint/stargazers) | React Components | MIT | React component library for business dashboards — `bpm.metric` with delta tracking, `bpm.metricRow`, `bpm.table`, `bpm.plotlyChart`, `bpm.sidebar`. |
 | **[Motor Admin](https://github.com/motor-admin/motor-admin)** | [![GitHub Repo stars](https://img.shields.io/github/stars/motor-admin/motor-admin?style=social)](https://github.com/motor-admin/motor-admin/stargazers) | Admin Panel + BI | MIT | No-code admin panel and business intelligence software (Rails + React) with drag-and-drop report builder, charts, KPI tracking, RBAC, REST API. |
 
-> **Sort order**: By GitHub stars descending (social badges link to stargazers page).
+> **Sort order**: By GitHub_Stars descending (social badges link to stargazers page).
 
 ### Additional Strong Open-Source Options
 
